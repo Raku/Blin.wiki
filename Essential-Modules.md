@@ -2,7 +2,7 @@ These modules are considered essential and should be part of a more frequent Bli
 
 Name | Reason | Notes | Proposed By 
 --|--|--|--
-Cro | | | coke
+cro | | | coke
 Red | | Currently blocked by #39| coke
 
 ```
