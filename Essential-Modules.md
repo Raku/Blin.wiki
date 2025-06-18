@@ -4,3 +4,7 @@ Name | Reason | Notes | Proposed By
 --|--|--|--
 Cro | | | coke
 Red | | Currently blocked by #39| coke
+
+```
+10:44 < jdv> i'd say all the cro dists, zef, DBIish, DB::Pg, the handful of ssl dists at least
+```
