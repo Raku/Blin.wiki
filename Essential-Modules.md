@@ -8,3 +8,5 @@ Red | | Currently blocked by #39| coke
 ```
 10:44 < jdv> i'd say all the cro dists, zef, DBIish, DB::Pg, the handful of ssl dists at least
 ```
+
+Add currently listing from [Rakudo *](https://github.com/rakudo/star/blob/master/etc/modules.txt)
