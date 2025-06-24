@@ -1,4 +1,4 @@
-These modules are considered essential and should be part of a more frequent Blin run to identify any potential issues.
+These modules are considered essential and should be part of a more frequent Blin run to identify any potential issues. Additionally they **must** pass tests - having no *new* failure is not sufficient, as it is for the main Blin run.
 
 Name | Reason | Notes | Proposed By 
 --|--|--|--
