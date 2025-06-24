@@ -8,6 +8,10 @@ Ake | | Needed for release management | coke
 
 ```
 10:44 < jdv> i'd say all the cro dists, zef, DBIish, DB::Pg, the handful of ssl dists at least
+
+
+16:41 < jdv> oh, the PDF module should probably be on this list in that case.  it typically finds more regressions than
+             anything else, iirc:)
 ```
 
 
