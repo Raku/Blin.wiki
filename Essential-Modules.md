@@ -76,3 +76,12 @@ sigpipe                  git  https://github.com/Leont/sigpipe.git              
 App-Prove6               git  https://github.com/Leont/app-prove6.git                                0.0.18    
 LibraryCheck             git  https://github.com/jonathanstowe/LibraryCheck.git                      v0.0.12   
 ```
+
+```
+15:12 < patrickb> Cro, DBIish, DB::Pg, DB::SQLite, DBDish::ODBC, Humming-Bird, Ake, App::MoarVM::Debug, App::Prove6,
+                  App::Rak, Badger, Base64, Base64::Native, BSON::Simple, DateTime::Timezones, Email::MIME, Email, fez,
+                  zef, File::HomeDir, File::Temp, Getopt::Long, Grammar::Debugger, Log::Async, Log::Timeline,
+                  MoarVM::Remote, Net::SMTP,  Net::SMTP::Client::Async, OO::Monitors, Rainbow, Spreadsheet::XLSX,
+                  Terminal::
+15:12 < patrickb> LineEditor, Terminal::Print, Terminal::Widgets, Test::Mock
+```
