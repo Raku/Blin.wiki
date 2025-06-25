@@ -88,4 +88,9 @@ LibraryCheck             git  https://github.com/jonathanstowe/LibraryCheck.git 
                   MoarVM::Remote, Net::SMTP,  Net::SMTP::Client::Async, OO::Monitors, Rainbow, Spreadsheet::XLSX,
                   Terminal::
 15:12 < patrickb> LineEditor, Terminal::Print, Terminal::Widgets, Test::Mock
+23:16 < disbot3> <jubilatious1_98524> @Coke Linenoise
+23:17 < disbot3> <jubilatious1_98524> @Coke Text::CSV
+23:18 < disbot3> <jubilatious1_98524> @Coke XML
+23:25 < disbot3> <jubilatious1_98524> @Coke PrettyDump
+23:39 < disbot3> <jubilatious1_98524> @Coke _ (lowbar)
 ```
