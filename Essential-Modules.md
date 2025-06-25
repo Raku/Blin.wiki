@@ -1,27 +1,26 @@
-These modules are considered essential and should be part of a more frequent Blin run to identify any potential issues. Additionally they **must** pass tests - having no *new* failure is not sufficient, as it is for the main Blin run.
+These modules are considered essential<sup>\*</sup> and should be part of a more frequent Blin run to identify any potential issues. Additionally they **must** pass tests - having no *new* failure is not sufficient, as it is for the main Blin run.
 
-Name | Reason | Notes | Proposed By 
---|--|--|--
-cro | | | coke
-Red | | Currently blocked by #39| coke
-Ake | | Needed for release management | coke
+| Name | From  | Reason | Notes |
+|------|-------|--------|-------|
+| cro  | coke  |        |
+| Red  | coke  |        | Currently blocked by #39
+| Ake  | coke  | RELENG |
+| PDF  | jdv   | canary |
+| zef  | rstar | eco    |
+| App::Zef-Deps | rstar | eco    |
+| Linenoise | jubilatious |
+| Text::CSV | jubilatious |
+| XML | jubilatious |
+| PrettyDump | jubilatious |
+| _ | jubilatious |
 
 ```
-10:44 < jdv> i'd say all the cro dists, zef, DBIish, DB::Pg, the handful of ssl dists at least
-
-
-16:41 < jdv> oh, the PDF module should probably be on this list in that case.  it typically finds more regressions than
-             anything else, iirc:)
+10:44 < jdv> i'd say all the DBIish, DB::Pg, the handful of ssl dists at least
 ```
-
-
 
 Curate listing from [Rakudo *](https://github.com/rakudo/star/blob/master/etc/modules.txt)
 
-
 ```
-zef
-App::Zef-Deps
 L10N
 File-Find
 Terminal-ANSIColor
@@ -37,7 +36,6 @@ File-Temp                git  https://github.com/2colours/raku-File-Temp.git    
 NativeHelpers-Blob       git  https://github.com/salortiz/NativeHelpers-Blob.git                     v0.1.12   
 NativeLibs               git  https://github.com/salortiz/NativeLibs.git                             v0.0.9    
 DBIish                   git  https://github.com/raku-community-modules/DBIish.git                   0.6.6     
-XML                      git  https://github.com/raku-community-modules/XML.git                      0.3.6     
 LibXML                   git  https://github.com/libxml-raku/LibXML-raku                             0.10.14   
 Template6                git  https://github.com/raku-community-modules/Template6.git                0.14.0    
 URI                      git  https://github.com/raku-community-modules/uri.git                      0.3.8     
@@ -82,15 +80,9 @@ LibraryCheck             git  https://github.com/jonathanstowe/LibraryCheck.git 
 ```
 
 ```
-15:12 < patrickb> Cro, DBIish, DB::Pg, DB::SQLite, DBDish::ODBC, Humming-Bird, Ake, App::MoarVM::Debug, App::Prove6,
+15:12 < patrickb> DBIish, DB::Pg, DB::SQLite, DBDish::ODBC, Humming-Bird, Ake, App::MoarVM::Debug, App::Prove6,
                   App::Rak, Badger, Base64, Base64::Native, BSON::Simple, DateTime::Timezones, Email::MIME, Email, fez,
-                  zef, File::HomeDir, File::Temp, Getopt::Long, Grammar::Debugger, Log::Async, Log::Timeline,
+                  File::HomeDir, File::Temp, Getopt::Long, Grammar::Debugger, Log::Async, Log::Timeline,
                   MoarVM::Remote, Net::SMTP,  Net::SMTP::Client::Async, OO::Monitors, Rainbow, Spreadsheet::XLSX,
                   Terminal::
 15:12 < patrickb> LineEditor, Terminal::Print, Terminal::Widgets, Test::Mock
-23:16 < disbot3> <jubilatious1_98524> @Coke Linenoise
-23:17 < disbot3> <jubilatious1_98524> @Coke Text::CSV
-23:18 < disbot3> <jubilatious1_98524> @Coke XML
-23:25 < disbot3> <jubilatious1_98524> @Coke PrettyDump
-23:39 < disbot3> <jubilatious1_98524> @Coke _ (lowbar)
-```
