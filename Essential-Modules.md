@@ -10,8 +10,8 @@ These modules are considered essential<sup>\*</sup> and should be part of a more
 | App::Rak | patrickb |
 | App::Zef-Deps | rstar | eco    |
 | Badger | patrickb |
-| Base64::Native | patrickb |
 | Base64 | patrickb |
+| Base64::Native | patrickb |
 | BSON::Simple | patrickb |
 | Config-TOML | rstar |
 | cro  | coke  |        |
@@ -22,10 +22,10 @@ These modules are considered essential<sup>\*</sup> and should be part of a more
 | DB::SQLite | patrickb |
 | DBDish::ODBC | patrickb |
 | DBIish | rstar |
-| Digest-MD5 | rstar |
 | Digest | rstar |
-| Email::MIME | patrickb |
+| Digest-MD5 | rstar |
 | Email | patrickb |
+| Email::MIME | patrickb |
 | Encode | rstar |
 | fez | patrickb |
 | File-Directory-Tree | rstar |
@@ -65,8 +65,8 @@ These modules are considered essential<sup>\*</sup> and should be part of a more
 | MoarVM::Remote | patrickb |
 | NativeHelpers-Blob | rstar |
 | NativeLibs | rstar |
-| Net::SMTP::Client::Async | patrickb |
 | Net::SMTP | patrickb |
+| Net::SMTP::Client::Async | patrickb |
 | OO-Monitors | rstar |
 | OO::Monitors | patrickb |
 | OpenSSL | rstar |
