@@ -4,9 +4,9 @@ These modules are considered essential<sup>\*</sup> and should be part of a more
 |------|-------|--------|-------|
 | _ | jubilatious |
 | Ake  | coke  | RELENG |
-| App::Prove6 | rstar |
 | App::MoarVM::Debug | patrickb |
 | App::Prove6 | patrickb |
+| App::Prove6 | rstar |
 | App::Rak | patrickb |
 | App::Zef-Deps | rstar | eco    |
 | Badger | patrickb |
@@ -29,24 +29,24 @@ These modules are considered essential<sup>\*</sup> and should be part of a more
 | fez | patrickb |
 | File::Directory::Tree | rstar |
 | File::Find | rstar |
-| File::Temp | rstar |
-| File::Which | rstar |
 | File::HomeDir | patrickb |
 | File::Temp | patrickb |
-| Getopt::Long | rstar |
+| File::Temp | rstar |
+| File::Which | rstar |
 | Getopt::Long | patrickb |
+| Getopt::Long | rstar |
+| Grammar::Debugger | patrickb |
 | Grammar::Debugger | rstar |
 | Grammar::Profiler::Simple | rstar |
-| Grammar::Debugger | patrickb |
 | HTTP::Easy | rstar |
 | HTTP::Status | rstar |
 | HTTP::UserAgent | rstar |
 | Humming-Bird | patrickb |
 | IO::Capture::Simple | rstar |
-| IO::Socket::SSL | rstar |
-| IO::String | rstar |
 | IO::Socket::Async::SSL | jdv |
 | IO::Socket::SSL | jdv |
+| IO::Socket::SSL | rstar |
+| IO::String | rstar |
 | JSON::Class | rstar | | Which one? Both?
 | JSON::Fast | rstar |
 | JSON::Tiny | rstar |
@@ -91,10 +91,10 @@ These modules are considered essential<sup>\*</sup> and should be part of a more
 | Terminal::Print | patrickb |
 | Terminal::Widgets | patrickb |
 | Test::META | rstar |
+| Test::Mock | patrickb |
 | Test::Mock | rstar |
 | Test::Output | rstar |
 | Test::When | rstar |
-| Test::Mock | patrickb |
 | Text::CSV | jubilatious |
 | URI | rstar |
 | XML | jubilatious |
