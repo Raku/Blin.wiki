@@ -1,5 +1,7 @@
 These modules are considered essential<sup>\*</sup> and should be part of a more frequent Blin run to identify any potential issues. Additionally they **must** pass tests - having no *new* failure is not sufficient, as it is for the main Blin run.
 
+This module list is now used when you run `bin/blin.p6` on the `coke/cleanup` branch
+
 | Name | From  | Reason | Notes |
 |------|-------|--------|-------|
 | _ | jubilatious |
