@@ -54,6 +54,6 @@ We can't share data between release managers, or across runs of the tool, so we 
 # Future Ideas
 
 * Provide a badge function for modules to show the latest version of rakudo they passed on?
-  * _Mainly for use on raku.land?  Or GitHub also?_
+  * For use on raku.land or in the modules repo itself.
 * Hide or remove test runs from non-tagged commits once the corresponding built release is tested.
 * Could post-populate the database for previous releases.
