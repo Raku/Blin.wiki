@@ -26,4 +26,4 @@ Currently, if a modules fails release over release, we continue to test it going
 # future only
 * provide a badge function for modules to show the latest version of rakudo they passed on? Mainly for use on raku.land.
 * could post-populate the database for previous releases
-* hide or remove non-tagged commits once the corresponding built release is tested.
+* hide or remove test runs from non-tagged commits once the corresponding built release is tested.
