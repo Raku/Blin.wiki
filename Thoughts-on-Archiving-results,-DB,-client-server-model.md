@@ -15,7 +15,9 @@ We can't share data between release managers, or across runs of the tool, so we 
 
 Each test run must track:
 
-* revs - Args passed into `blin` for From and To versions, in one of the formats supported by `git rev-parse`
+* versions - Args passed into `blin` for From and To versions 
+  * _Is this in one of the formats supported by `git rev-parse` (a repository rev) or by Raku version info (a zef/fez version)?_
+  * _Is this versions of **Rakudo** or of the **tested module**?_
 * arch - Architecture of the pre-built Rakudo used for testing (what is the format here?)
 * module - Full name with api/ver/auth as specified as possible
 * status - Pass, Fail, Cyclic Dep, etc.
@@ -26,6 +28,7 @@ Each test run must track:
 And for each module:
 
 * 1:N bug - Link to bug report in module repo noting issue
+  * _Why do you call this a '1:N bug'?_
 
 Slicing the data:
 
