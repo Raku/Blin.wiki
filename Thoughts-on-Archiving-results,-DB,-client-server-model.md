@@ -1,4 +1,10 @@
-#some realted issues:
+# Some problems
+
+it takes forever to run blin, and if something happens during the very long runtime, you lose everything and have to start over.
+
+We can't share data between release managers, or across runs of the tool, so we have to overtest.
+
+# some realted issues:
 * https://github.com/Raku/blin/issues/41
 * https://github.com/Raku/blin/issues/40
 * https://github.com/Raku/blin/issues/38
