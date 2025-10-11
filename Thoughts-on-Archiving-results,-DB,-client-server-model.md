@@ -1,11 +1,12 @@
 
 Each test run:
-commit/tag - args passed into blin for from-to versions
-arch - architecture of the prebuilt raku used for testing (what is the format here?)
-module - full name, with api/version/auth as specified as possible.
-Status - pass, fail, cyclic dep, etc.
-output - the test output
-bisect - if failed, the guilty commit
+* commit/tag - args passed into blin for from-to versions
+* arch - architecture of the prebuilt raku used for testing (what is the format here?)
+* module - full name, with api/version/auth as specified as possible.
+* Status - pass, fail, cyclic dep, etc.
+* output - the test output
+* bisect - if failed, the guilty commit
+* tester - where/who ran this test.
 
 Slicing the data:
 * For a given commit/tag, generate a report showing all the failures.
