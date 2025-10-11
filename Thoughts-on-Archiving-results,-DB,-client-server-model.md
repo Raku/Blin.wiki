@@ -18,7 +18,8 @@ We can't share data between release managers, or across runs of the tool, so we 
 * versions - Args passed into `blin` for From and To versions 
   * _Is this in one of the formats supported by `git rev-parse` (a repository rev) or by Raku version info (a zef/fez version)?_
   * _Is this versions of **Rakudo** or of the **tested module**?_
-* arch - Architecture of the pre-built Rakudo used for testing (what is the format here?)
+* arch - Architecture of the pre-built Rakudo used for testing
+  * _What is the format here?_
 * module - Full name with api/ver/auth as specified as possible
 * status - Pass, Fail, Cyclic Dep, etc.
 * output - The captured test output
@@ -55,6 +56,7 @@ We can't share data between release managers, or across runs of the tool, so we 
 
 # Future Ideas
 
-* provide a badge function for modules to show the latest version of rakudo they passed on? Mainly for use on raku.land.
-* could post-populate the database for previous releases
-* hide or remove test runs from non-tagged commits once the corresponding built release is tested.
+* Provide a badge function for modules to show the latest version of rakudo they passed on?
+  * _Mainly for use on raku.land?  Or GitHub also?_
+* Hide or remove test runs from non-tagged commits once the corresponding built release is tested.
+* Could post-populate the database for previous releases.
