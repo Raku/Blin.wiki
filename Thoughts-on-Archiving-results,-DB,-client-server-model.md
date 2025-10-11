@@ -1,31 +1,37 @@
-# Some problems
+# Current Problems
 
-it takes forever to run blin, and if something happens during the very long runtime, you lose everything and have to start over.
+It takes forever to run `blin`, and if something happens during that very long runtime, you lose everything and have to start over.
 
-We can't share data between release managers, or across runs of the tool, so we have to overtest.
+We can't share data between release managers, or across runs of the tool, so we have to over-test.
 
-# some realted issues:
+# Related Issues
+
 * https://github.com/Raku/blin/issues/41
 * https://github.com/Raku/blin/issues/40
 * https://github.com/Raku/blin/issues/38
 * https://github.com/Raku/blin/issues/9
 
-Each test run:
-* commit/tag - args passed into blin for from-to versions
-* arch - architecture of the prebuilt raku used for testing (what is the format here?)
-* module - full name, with api/version/auth as specified as possible.
-* Status - pass, fail, cyclic dep, etc.
-* output - the test output
-* bisect - if failed, the guilty commit
-* tester - where/who ran this test.
+# Data to Track
 
-Each module
-* 1:N bug - link to bug report in module repo noting issue.
+Each test run must track:
+
+* revs - Args passed into `blin` for From and To versions, in one of the formats supported by `git rev-parse`
+* arch - Architecture of the pre-built Rakudo used for testing (what is the format here?)
+* module - Full name with api/ver/auth as specified as possible
+* status - Pass, Fail, Cyclic Dep, etc.
+* output - The captured test output
+* bisect - If failed, the guilty commit as determined by bisection
+* tester - Where/who ran this test.
+
+And for each module:
+
+* 1:N bug - Link to bug report in module repo noting issue
 
 Slicing the data:
+
 * For a given commit/tag, generate a report showing all the failures.
 * For a given module, show the history of pass/fails.
-* with a client/server model, we can show overall progress of jobs reporting in.
+* With a client/server model, we can show overall progress of jobs reporting in.
 
 # current vs. future
 
