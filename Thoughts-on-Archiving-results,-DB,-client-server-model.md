@@ -23,3 +23,7 @@ Currently, a release manager runs blin as needed. With a DB, we could setup a jo
 
 Currently, if a modules fails release over release, we continue to test it going forward. With a job queue, we can easily omit repeat failures (say, 2 release in a row) from the queue. (if a new version is released under a given auth, that resets the clock).
 
+# future only
+* provide a badge function for modules to show the latest version of rakudo they passed on? Mainly for use on raku.land.
+* could post-populate the database for previous releases
+
