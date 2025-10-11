@@ -1,0 +1,24 @@
+
+Each test run:
+commit/tag - args passed into blin for from-to versions
+arch - architecture of the prebuilt raku used for testing (what is the format here?)
+module - full name, with api/version/auth as specified as possible.
+Status - pass, fail, cyclic dep, etc.
+output - the test output
+bisect - if failed, the guilty commit
+
+Slicing the data:
+* For a given commit/tag, generate a report showing all the failures.
+* For a given module, show the history of pass/fails.
+* with a client/server model, we can show overall progress of jobs reporting in.
+
+# current vs. future
+
+Currently, each run will run the module at the new version, and if that fails, also at the old version. With this, we can check the DB to see if we need to do a run.
+
+Currently, a release manager runs blin as needed. With a DB, we could setup a job queue where trusted agents could ask for jobs, run the tests, and report back to the server.
+   * Would have to be trusted agents, known users from the community
+   * Release Managers could say “this commit needs testing”, which would kick off jobs in the queue.
+
+Currently, if a modules fails release over release, we continue to test it going forward. With a job queue, we can easily omit repeat failures (say, 2 release in a row) from the queue. (if a new version is released under a given auth, that resets the clock).
+
