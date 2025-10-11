@@ -15,11 +15,9 @@ We can't share data between release managers, or across runs of the tool, so we 
 
 **Each test run must track:**
 
-* versions - Args passed into `blin` for From and To versions 
-  * _Is this in one of the formats supported by `git rev-parse` (a repository rev) or by Raku version info (a zef/fez version)?_
-  * _Is this versions of **Rakudo** or of the **tested module**?_
+* version - the version of Rakudo used for the test. Either a sha1 or a tag
 * arch - Architecture of the pre-built Rakudo used for testing
-  * _What is the format here?_
+  * _What is the format here? Does commitable6 have one we can use_
 * module - Full name with api/ver/auth as specified as possible
 * status - Pass, Fail, Cyclic Dep, etc.
 * output - The captured test output
@@ -28,8 +26,7 @@ We can't share data between release managers, or across runs of the tool, so we 
 
 **And for each module:**
 
-* 1:N bug - Link to bug report in module repo noting issue
-  * _Why do you call this a '1:N bug'?_
+* list of bugs - Link to bug report in module repo noting issue
 
 **Slicing the data:**
 
