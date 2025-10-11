@@ -1,3 +1,7 @@
+https://github.com/Raku/blin/issues/41
+https://github.com/Raku/blin/issues/40
+https://github.com/Raku/blin/issues/38
+https://github.com/Raku/blin/issues/9
 
 Each test run:
 * commit/tag - args passed into blin for from-to versions
