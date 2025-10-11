@@ -8,6 +8,9 @@ Each test run:
 * bisect - if failed, the guilty commit
 * tester - where/who ran this test.
 
+Each module
+* 1:N bug - link to bug report in module repo noting issue.
+
 Slicing the data:
 * For a given commit/tag, generate a report showing all the failures.
 * For a given module, show the history of pass/fails.
