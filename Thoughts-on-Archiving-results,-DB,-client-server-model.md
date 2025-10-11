@@ -39,11 +39,13 @@ We can't share data between release managers, or across runs of the tool, so we 
 # Functionality Before/After This Work
 
 **Currently:**
+
 * Each run will run the module at the new version, and if that fails, also at the old version.
 * The Release Manager runs `blin` "as needed".
 * If a module fails release after release, we continue to test it going forward.
 
 **After change:**
+
 * We can check the DB to see if we need to do a run.
 * We could setup a job queue where trusted agents could ask for jobs, run the tests, and report back to the server.
    * Would have to be trusted, known users from the community
@@ -51,7 +53,8 @@ We can't share data between release managers, or across runs of the tool, so we 
 * With a job queue, we can easily omit repeat failures (say, 2 release in a row) from the queue.
    * If a new version is released under a given auth, that resets the clock.
 
-# future only
+# Future Ideas
+
 * provide a badge function for modules to show the latest version of rakudo they passed on? Mainly for use on raku.land.
 * could post-populate the database for previous releases
 * hide or remove test runs from non-tagged commits once the corresponding built release is tested.
