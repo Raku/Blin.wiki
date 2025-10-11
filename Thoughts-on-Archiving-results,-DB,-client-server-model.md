@@ -13,7 +13,7 @@ We can't share data between release managers, or across runs of the tool, so we 
 
 # Data to Track
 
-Each test run must track:
+**Each test run must track:**
 
 * versions - Args passed into `blin` for From and To versions 
   * _Is this in one of the formats supported by `git rev-parse` (a repository rev) or by Raku version info (a zef/fez version)?_
@@ -25,26 +25,31 @@ Each test run must track:
 * bisect - If failed, the guilty commit as determined by bisection
 * tester - Where/who ran this test.
 
-And for each module:
+**And for each module:**
 
 * 1:N bug - Link to bug report in module repo noting issue
   * _Why do you call this a '1:N bug'?_
 
-Slicing the data:
+**Slicing the data:**
 
 * For a given commit/tag, generate a report showing all the failures.
 * For a given module, show the history of pass/fails.
 * With a client/server model, we can show overall progress of jobs reporting in.
 
-# current vs. future
+# Functionality Before/After This Work
 
-Currently, each run will run the module at the new version, and if that fails, also at the old version. With this, we can check the DB to see if we need to do a run.
+**Currently:**
+* Each run will run the module at the new version, and if that fails, also at the old version.
+* The Release Manager runs `blin` "as needed".
+* If a module fails release after release, we continue to test it going forward.
 
-Currently, a release manager runs blin as needed. With a DB, we could setup a job queue where trusted agents could ask for jobs, run the tests, and report back to the server.
-   * Would have to be trusted agents, known users from the community
+**After change:**
+* We can check the DB to see if we need to do a run.
+* We could setup a job queue where trusted agents could ask for jobs, run the tests, and report back to the server.
+   * Would have to be trusted, known users from the community
    * Release Managers could say “this commit needs testing”, which would kick off jobs in the queue.
-
-Currently, if a modules fails release over release, we continue to test it going forward. With a job queue, we can easily omit repeat failures (say, 2 release in a row) from the queue. (if a new version is released under a given auth, that resets the clock).
+* With a job queue, we can easily omit repeat failures (say, 2 release in a row) from the queue.
+   * If a new version is released under a given auth, that resets the clock.
 
 # future only
 * provide a badge function for modules to show the latest version of rakudo they passed on? Mainly for use on raku.land.
