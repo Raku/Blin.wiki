@@ -1,6 +1,6 @@
 # Current Problems
 
-It takes forever to run `blin`, and if something happens during that very long runtime, you lose everything and have to start over. (As just happened again on the initial run for the 2025.10 pre-release check)
+It takes many hours to run `blin`, and if something happens during that very long runtime, you lose everything and have to start over. (As just happened again on the initial run for the 2025.10 pre-release check)
 
 We can't share data between release managers, or across runs of the tool, so we have to over-test.
 
