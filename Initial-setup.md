@@ -1,6 +1,6 @@
-* Install deps
+# Install deps
 
-# the published version has an issue with SSL dependencies, we need to clean that up
+> The published version has an issue with SSL dependencies, we need to clean that up
 
 ```
 $ git clone git@github.com:Raku/whateverable.git
