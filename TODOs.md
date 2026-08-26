@@ -1,4 +1,3 @@
-* Fix JSON::Class processing (#39)
 
 * .bisect in bin/blin can be undefined
 
