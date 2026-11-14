@@ -1,6 +1,6 @@
 # Overview
 
-Once a week or on-demand run the L<Blin tool|https://github.com/Raku/Blin> to
+Once a week or on-demand run Blin to
 check regressions in the ecosystem modules.
 
 ## MoarVM/NQP
