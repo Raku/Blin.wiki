@@ -1,38 +1,42 @@
+# Overview
+
 Once a week or on-demand run the L<Blin tool|https://github.com/Raku/Blin> to
 check regressions in the ecosystem modules.
 
-First, bump MoarVM and NQP if necessary. To do so you can either use
-a very helpful L<Z script|https://github.com/Raku/z> or obtain
-actual values using C<git describe> in appropriate repo and edit the MOAR_REVISION
-and NQP_REVISION files.
+## MoarVM/NQP
 
-Given you have a Blin image built and ready, run it to get results.
-Don't forget to remove previous results with
+If there are any MoarVM commits, bump the NQP dependency on Moar.
 
-    sudo rm -rf /var/tmp/Blin-volume/
+For any NQP commits (including MoarVM bumps), bump the Rakudo dependency on NQP.
 
-On a machine with 12-16 cores Ryzen CPU and SSD it usually
-takes about 2 hours to test the ecosystem.
-Note you need at least 32 GB of RAM for this.
+Doing this per commit allows for a fine-grained bisect to assist in finding any issues.
 
-When the results are here, a file C<failures.md> is generated in
-the C</var/tmp/Blin-volume/output/> directory. Carefully read what
-modules are there and manually check them for false positives.
+## Results
 
-Possible false positives are:
+Each time you run blin, run it against a specific commit (not HEAD). You may have
+to wait for committable to build HEAD before you start your run. On IRC, try:
 
-* Modules related to async sometimes have flapping tests
-* The C<November> module
+```
+17:44 < [Coke]> c: HEAD e
+17:44 < committable6> [Coke], ¦HEAD(a9267d8): «»
+```
 
-If the module installs fine on the latest Rakudo built from HEAD
-and failed on Blin it is likely not necessary to report it,
-when in doubt ask. If the module has weird failure mode (MoarVM oops, a segfault etc)
-then it's a good idea to report it anyway, if it fails more times than installs
-it's a good idea to report it too.
+To see the last commit that has been built. Note that commitable also builds branches,
+so you can do a blin run against a commit that hasn't been merged to main yet; however
+it must be a commit from the rakudo/rakudo repository.
 
-Modify the C<failures.md> report to remove false positives and
-post it as a new Rakudo blocker ticket.
+Each blin is running under a very busy system, and so you may find in the first
+run that there are OOM or other failures.
 
-Generally, any kind of breakage in modules is unwanted, but there are
-exceptions. Submit Pull Requests to anything that is affected and file
-rakudo tickets for all unwanted changes in Rakudo behavior.
+To be sure, you can re-run blin against the same commit with just those modules
+that failed.
+
+## Reporting
+
+Ideally, you'll want to take output/failures.md post run, trim out the output,
+and use it to create a blocker ticket at rakudo/rakudo. Depending on irc
+presence, announcing the failed modules there may be enough, but to be
+sure it gets noticed and resolved, open a ticket. Note that the fix may
+end up being on the module itself (in which case open a ticket there also)
+ and it may require a new release. Or
+the issue may be with a rakudo commit that needs to be updated.
